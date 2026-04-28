@@ -1,0 +1,15 @@
+{
+  "package_id": "com.icedgrapefruit.workout",
+  "edition": "202601",
+  "name": "Apple Watch Workout",
+  "version": "0.1.0",
+  "min_app_version": "0.1.0",
+  "tagline": "Apple Watch workout metrics on G2 glasses",
+  "description": "Mirrors Apple Watch workout metrics on G2 glasses: heart rate, distance, pace, calories, and elapsed time. Supports demo mode and live sync via HTTP polling.",
+  "author": "IcedGrapeFruit",
+  "entrypoint": "index.html",
+  "permissions": {
+    "network": ["*"],
+    "fs": []
+  }
+}
